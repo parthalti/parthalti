@@ -55,6 +55,14 @@ I build projects to understand how software works end-to-end—from interfaces a
 <tr>
 <td width="50%" valign="top">
 
+### 🏋️ GymSense AI
+Full-stack workout-tracking prototype using browser-based MediaPipe pose landmarks for experimental rep and timed-hold estimates, with FastAPI, PostgreSQL, account-based workout history, and progress analytics. The estimates do not certify technique or safety.
+
+[**↗ REPOSITORY**](https://github.com/parthalti/GymSense-AI) · [**LIVE PREVIEW**](https://gymsense-ai-tpbv.onrender.com) · [**CASE STUDY**](https://github.com/parthalti/parth-alti-portfolio/blob/main/docs/PROJECT_CASE_STUDIES.md#gymsense-ai)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🚦 FlowSight
 Explainable traffic analytics dashboard combining OpenStreetMap road context with machine-learning exploration of simulated traffic observations.
 
