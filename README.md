@@ -69,6 +69,8 @@ Explainable traffic analytics dashboard combining OpenStreetMap road context wit
 [**↗ REPOSITORY**](https://github.com/parthalti/FlowSight) · [**CASE STUDY**](https://github.com/parthalti/parth-alti-portfolio/blob/main/docs/PROJECT_CASE_STUDIES.md#flowsight)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏥 RAMS Hospital
